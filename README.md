@@ -40,7 +40,7 @@ Não é necessário ter Python, PyInstaller ou qualquer ferramenta de desenvolvi
 
 ## 📥 Instalação
 
-1. Baixe o instalador `Setup_SAFIN.exe` mais recente.
+1. Baixe o instalador `SAFIN_installer.exe` mais recente.
 2. Execute o arquivo e siga os passos do assistente de instalação.
 3. Ao final, o programa abre automaticamente e cria atalhos na Área de Trabalho e no Menu Iniciar.
 
